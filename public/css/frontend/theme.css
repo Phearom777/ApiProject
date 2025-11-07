@@ -1,0 +1,432 @@
+@import url("https://fonts.googleapis.com/css2?family=Urbanist&display=swap");
+
+/* Global Color */
+:root {
+    --gray: #ebebeb;
+    --white: #ffffff;
+    --blue: #0a2f57;
+    --yellow: #fbba00;
+    --green: #00be40;
+    --pink: #f25d92;
+    --black: #211e1e;
+    --red: rgb(217, 41, 47);
+}
+
+body {
+    font-family: "Urbanist", sans-serif !important;
+}
+a,
+a:hover {
+    text-decoration: none !important;
+}
+section {
+    margin: 0px 0px  40px;
+}
+
+.shop figure .thumbnail img,
+.shop figure .thumbnail img:hover,
+.product-detail figure .thumbnail img,
+.product-detail figure .thumbnail img:hover,
+.home figure .thumbnail img,
+.home figure .thumbnail img:hover,
+header .menu li a {
+    transition: all 0.4s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* === Header Container === */
+header {
+    background: #f8f8f8;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    margin-bottom: 0px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* === Logo === */
+.logo h1 {
+    color: #333;
+    font-size: 24px;
+    text-transform: uppercase;
+}
+
+/* === Menu === */
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu li a {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 20px 0 5px;
+    transition: all 0.3s ease;
+}
+
+.menu li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #333;
+    transition: width 0.3s ease;
+}
+
+.menu li a:hover::after {
+    width: 100%;
+}
+
+/* === Search Box === */
+.search form {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.search .box {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.search button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+/* === Menu Toggle (Hamburger) === */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    width: 30px;
+    height: 25px;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    height: 3px;
+    background-color: #333;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+/* Toggle to X */
+.menu-toggle.active .bar:nth-child(1) {
+    transform: rotate(45deg) translate(10px, 10px);
+}
+
+.menu-toggle.active .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active .bar:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+.cart{
+    cursor: pointer;
+}
+/* === Responsive === */
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #f0f0f0;
+        padding: 5px 0;
+        text-align: center;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .menu li {
+        padding: 5px 0;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .search {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .search form {
+        width: 100%;
+        justify-content: start;
+    }
+
+    .search .box {
+        width: 70%;
+    }
+    .signup .btn {
+        font-size: x-small;
+    }
+    .img{
+        min-height:300px;
+    }
+  
+
+}
+/* signup class */
+/* === Signup Buttons Section === */
+.signup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: 5px; */
+    /* margin-top: 20px; */
+}
+
+/* Footer */
+footer {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--gray);
+}
+footer span {
+    font-weight: bold;
+}
+.img{
+    /* min-height:460px; */
+    max-height:370px;
+    min-height: 370px;
+}
+.shop_img{
+    max-height:340px;
+    min-height: 340px;
+}
+.detail_img{
+    width: 100%;
+}
+/* @Home */
+.shop .main-title,
+.product-detail .main-title,
+.home .main-title {
+    color: var(--black);
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+.shop figure .thumbnail img,
+.product-detail figure .thumbnail img,
+.home figure .thumbnail img {
+    width: 100%;
+}
+.shop figure .thumbnail img:hover,
+.product-detail figure .thumbnail img:hover,
+.home figure .thumbnail img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgb(0 0 0 / 20%);
+}
+.shop figure .detail,
+.product-detail figure .detail,
+.home figure .detail {
+    padding: 15px;
+}
+.shop .price-list,
+.product-detail .price-list,
+.home .price-list {
+    display: flex;
+}
+.shop .price-list .sale-price,
+.product-detail .price-list .sale-price,
+.home .price-list .sale-price {
+    color: var(--red);
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+figure .thumbnail {
+    position: relative;
+}
+figure .thumbnail .status {
+    z-index: 100;
+    padding: 5px 10px;
+    position: absolute;
+    color: var(--white);
+    background-color: var(--red);
+}
+
+.product-detail .review .detail .price-list,
+.product-detail .review .detail .title,
+.product-detail .review .detail .group-size {
+    margin-bottom: 25px;
+}
+.product-detail .review .detail .title {
+    font-weight: bold;
+}
+.product-detail .review .detail .group-size span {
+    margin-bottom: 5px;
+}
+.product-detail .review .detail .group-size .group {
+    border: 2px solid var(--gray);
+    border-radius: 5px;
+    padding: 5px 12px;
+    width: fit-content;
+}
+.product-detail .review .detail .group-size .title {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.product-detail .review .detail .group-size .group,
+.product-detail .review .detail .group-size .description {
+    margin-top: 10px;
+}
+
+.shop .filter .title {
+    font-weight: bold;
+}
+.shop .filter ul {
+    padding: 0px;
+    list-style: none;
+}
+.shop .filter ul li button {
+    padding: 10px;
+    width: 100%;
+    display: block;
+    font-weight: bold;
+    transition: all 0.3s;
+    background:none;
+    text-align: start;
+    border: none;
+}
+.shop .filter ul li button:hover {
+    color: var(--red);
+    background-color: #ccc;
+    transition: all 0.3s;
+}
+.shop .filter ul li:nth-child(even) {
+    background-color: var(--gray);
+}
+.shop .pagination li a {
+    font-weight: bold;
+    color: var(--blue);
+    background-color: var(--gray);
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.shop .block-price a {
+    border: 1px solid #b5adad;
+    padding: 10px 30px;
+    border-radius: 5px;
+    color: var(--black);
+    
+    transition: all 0.3s;
+}
+.shop .block-price a:hover {
+    color: var(--white);
+    background-color: var(--pink);
+    transition: all 0.3s;
+}
+
+.thumbnail .stock-status {
+    z-index: 100;
+    position: absolute;
+    width: fit-content;
+    padding: 5px;
+    color: var(--white);
+    background-color: var(--pink);
+}
+.home .thumbnail {
+    position: relative;
+}
+
+.news-blog .detail {
+    padding: 10px 0px !important;
+}
+.news-blog .detail .title {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.news-detail .detail .top {
+    display: flex;
+    gap: 50px;
+}
+.news-detail .detail .top span {
+    font-weight: bold;
+}
+/* responsive */
+/* Off-canvas sidebar from LEFT */
+.mobile-category-sidebar {
+  position: fixed;
+  top: 0;
+  left: -280px; /* hide left off-screen */
+  width: 260px;
+  height: 100vh;
+  background: #fff;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.25);
+  padding: 20px;
+  z-index: 3000;
+  overflow-y: auto;
+  transition: left 0.3s ease-in-out;
+}
+
+/* Show sidebar */
+.mobile-category-sidebar.active {
+  left: 0;
+}
+
+/* Close button */
+.mobile-category-sidebar .btn-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #333;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 2500;
+  display: none;
+}
+
+.overlay.active {
+  display: block;
+}
+.sign{
+    cursor: pointer;
+}
